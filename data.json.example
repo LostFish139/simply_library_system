@@ -1,0 +1,21 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "book_name": "示例图书1",
+            "author": "作者1",
+            "press": "出版社1",
+            "condition": true
+        },
+        {
+            "id": 2,
+            "book_name": "示例图书2",
+            "author": "作者2",
+            "press": "出版社2",
+            "condition": false
+        }
+    ],
+    "rent_record": {
+        "2": "借阅者姓名"
+    }
+}
